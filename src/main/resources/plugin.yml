@@ -1,0 +1,12 @@
+name: ThorHammer
+version: 1.0
+main: ru.thor.ThorPlugin
+api-version: 1.12
+commands:
+  setthor:
+    description: Назначить игрока Тором и выдать Молот
+    usage: /setthor <ник>
+  tweather:
+    description: Изменить погоду (доступно только Тору)
+    usage: /tweather <clear|rain|thunder>
+    
